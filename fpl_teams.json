@@ -3,103 +3,103 @@
     "id": 1,
     "name": "Arsenal",
     "short_name": "ARS",
-    "strength_score": 77.7
+    "strength_score": 70.2
   },
   {
     "id": 2,
     "name": "Aston Villa",
     "short_name": "AVL",
-    "strength_score": 43.7
+    "strength_score": 46.4
   },
   {
     "id": 3,
     "name": "Bournemouth",
     "short_name": "BOU",
-    "strength_score": 75.0
+    "strength_score": 68.5
   },
   {
     "id": 4,
     "name": "Brentford",
     "short_name": "BRE",
-    "strength_score": 60.0
+    "strength_score": 59.0
   },
   {
     "id": 5,
     "name": "Brighton",
     "short_name": "BHA",
-    "strength_score": 52.7
+    "strength_score": 54.1
   },
   {
     "id": 6,
     "name": "Chelsea",
     "short_name": "CHE",
-    "strength_score": 34.7
+    "strength_score": 45.2
   },
   {
     "id": 7,
     "name": "Coventry City",
     "short_name": "COV",
-    "strength_score": 36.0
+    "strength_score": 47.1
   },
   {
     "id": 8,
     "name": "Crystal Palace",
     "short_name": "CRY",
-    "strength_score": 11.7
+    "strength_score": 10.8
   },
   {
     "id": 9,
     "name": "Everton",
     "short_name": "EVE",
-    "strength_score": 47.0
+    "strength_score": 44.8
   },
   {
     "id": 10,
     "name": "Fulham",
     "short_name": "FUL",
-    "strength_score": 34.3
+    "strength_score": 29.1
   },
   {
     "id": 11,
     "name": "Hull City",
     "short_name": "HUL",
-    "strength_score": 49.7
+    "strength_score": 49.0
   },
   {
     "id": 12,
     "name": "Ipswich Town",
     "short_name": "IPS",
-    "strength_score": 28.0
+    "strength_score": 23.8
   },
   {
     "id": 13,
     "name": "Leeds",
     "short_name": "LEE",
-    "strength_score": 60.0
+    "strength_score": 54.8
   },
   {
     "id": 14,
     "name": "Liverpool",
     "short_name": "LIV",
-    "strength_score": 63.3
+    "strength_score": 65.1
   },
   {
     "id": 15,
     "name": "Man City",
     "short_name": "MCI",
-    "strength_score": 43.7
+    "strength_score": 53.3
   },
   {
     "id": 16,
     "name": "Man Utd",
     "short_name": "MUN",
-    "strength_score": 16.0
+    "strength_score": 15.0
   },
   {
     "id": 17,
     "name": "Newcastle",
     "short_name": "NEW",
-    "strength_score": 48.0
+    "strength_score": 50.6
   },
   {
     "id": 18,
@@ -111,12 +111,12 @@
     "id": 19,
     "name": "Spurs",
     "short_name": "TOT",
-    "strength_score": 62.0
+    "strength_score": 55.9
   },
   {
     "id": 20,
     "name": "Sunderland",
     "short_name": "SUN",
-    "strength_score": 28.3
+    "strength_score": 24.5
   }
 ]
