@@ -1611,9 +1611,16 @@
   },
   {
     "event": 24,
-    "team_h": 1,
-    "team_a": 14,
-    "kickoff_time": "2027-02-06T15:00:00Z",
+    "team_h": 13,
+    "team_a": 3,
+    "kickoff_time": "2027-02-05T20:00:00Z",
+    "finished": false
+  },
+  {
+    "event": 24,
+    "team_h": 12,
+    "team_a": 19,
+    "kickoff_time": "2027-02-06T12:30:00Z",
     "finished": false
   },
   {
@@ -1632,41 +1639,6 @@
   },
   {
     "event": 24,
-    "team_h": 9,
-    "team_a": 17,
-    "kickoff_time": "2027-02-06T15:00:00Z",
-    "finished": false
-  },
-  {
-    "event": 24,
-    "team_h": 10,
-    "team_a": 15,
-    "kickoff_time": "2027-02-06T15:00:00Z",
-    "finished": false
-  },
-  {
-    "event": 24,
-    "team_h": 12,
-    "team_a": 19,
-    "kickoff_time": "2027-02-06T15:00:00Z",
-    "finished": false
-  },
-  {
-    "event": 24,
-    "team_h": 13,
-    "team_a": 3,
-    "kickoff_time": "2027-02-06T15:00:00Z",
-    "finished": false
-  },
-  {
-    "event": 24,
-    "team_h": 16,
-    "team_a": 6,
-    "kickoff_time": "2027-02-06T15:00:00Z",
-    "finished": false
-  },
-  {
-    "event": 24,
     "team_h": 18,
     "team_a": 4,
     "kickoff_time": "2027-02-06T15:00:00Z",
@@ -1680,80 +1652,108 @@
     "finished": false
   },
   {
-    "event": 25,
-    "team_h": 2,
-    "team_a": 3,
-    "kickoff_time": "2027-02-10T20:00:00Z",
+    "event": 24,
+    "team_h": 16,
+    "team_a": 6,
+    "kickoff_time": "2027-02-06T17:30:00Z",
+    "finished": false
+  },
+  {
+    "event": 24,
+    "team_h": 9,
+    "team_a": 17,
+    "kickoff_time": "2027-02-07T14:00:00Z",
+    "finished": false
+  },
+  {
+    "event": 24,
+    "team_h": 10,
+    "team_a": 15,
+    "kickoff_time": "2027-02-07T14:00:00Z",
+    "finished": false
+  },
+  {
+    "event": 24,
+    "team_h": 1,
+    "team_a": 14,
+    "kickoff_time": "2027-02-07T16:30:00Z",
     "finished": false
   },
   {
     "event": 25,
-    "team_h": 7,
-    "team_a": 14,
-    "kickoff_time": "2027-02-10T20:00:00Z",
+    "team_h": 2,
+    "team_a": 3,
+    "kickoff_time": "2027-02-09T19:30:00Z",
     "finished": false
   },
   {
     "event": 25,
     "team_h": 8,
     "team_a": 4,
-    "kickoff_time": "2027-02-10T20:00:00Z",
-    "finished": false
-  },
-  {
-    "event": 25,
-    "team_h": 9,
-    "team_a": 13,
-    "kickoff_time": "2027-02-10T20:00:00Z",
-    "finished": false
-  },
-  {
-    "event": 25,
-    "team_h": 10,
-    "team_a": 18,
-    "kickoff_time": "2027-02-10T20:00:00Z",
+    "kickoff_time": "2027-02-09T19:30:00Z",
     "finished": false
   },
   {
     "event": 25,
     "team_h": 11,
     "team_a": 20,
-    "kickoff_time": "2027-02-10T20:00:00Z",
-    "finished": false
-  },
-  {
-    "event": 25,
-    "team_h": 12,
-    "team_a": 1,
-    "kickoff_time": "2027-02-10T20:00:00Z",
+    "kickoff_time": "2027-02-09T19:30:00Z",
     "finished": false
   },
   {
     "event": 25,
     "team_h": 16,
     "team_a": 5,
-    "kickoff_time": "2027-02-10T20:00:00Z",
+    "kickoff_time": "2027-02-09T20:15:00Z",
+    "finished": false
+  },
+  {
+    "event": 25,
+    "team_h": 7,
+    "team_a": 14,
+    "kickoff_time": "2027-02-10T19:30:00Z",
+    "finished": false
+  },
+  {
+    "event": 25,
+    "team_h": 9,
+    "team_a": 13,
+    "kickoff_time": "2027-02-10T19:30:00Z",
+    "finished": false
+  },
+  {
+    "event": 25,
+    "team_h": 10,
+    "team_a": 18,
+    "kickoff_time": "2027-02-10T19:30:00Z",
     "finished": false
   },
   {
     "event": 25,
     "team_h": 17,
     "team_a": 6,
-    "kickoff_time": "2027-02-10T20:00:00Z",
+    "kickoff_time": "2027-02-10T19:30:00Z",
     "finished": false
   },
   {
     "event": 25,
     "team_h": 19,
     "team_a": 15,
-    "kickoff_time": "2027-02-10T20:00:00Z",
+    "kickoff_time": "2027-02-10T20:15:00Z",
+    "finished": false
+  },
+  {
+    "event": 25,
+    "team_h": 12,
+    "team_a": 1,
+    "kickoff_time": "2027-02-11T20:00:00Z",
     "finished": false
   },
   {
     "event": 26,
     "team_h": 1,
     "team_a": 10,
-    "kickoff_time": "2027-02-20T15:00:00Z",
+    "kickoff_time": "2027-02-20T12:30:00Z",
     "finished": false
   },
   {
@@ -1767,13 +1767,6 @@
     "event": 26,
     "team_h": 4,
     "team_a": 7,
-    "kickoff_time": "2027-02-20T15:00:00Z",
-    "finished": false
-  },
-  {
-    "event": 26,
-    "team_h": 5,
-    "team_a": 19,
     "kickoff_time": "2027-02-20T15:00:00Z",
     "finished": false
   },
@@ -1793,8 +1786,8 @@
   },
   {
     "event": 26,
-    "team_h": 14,
-    "team_a": 11,
+    "team_h": 20,
+    "team_a": 9,
     "kickoff_time": "2027-02-20T15:00:00Z",
     "finished": false
   },
@@ -1802,28 +1795,42 @@
     "event": 26,
     "team_h": 15,
     "team_a": 17,
-    "kickoff_time": "2027-02-20T15:00:00Z",
+    "kickoff_time": "2027-02-20T17:30:00Z",
+    "finished": false
+  },
+  {
+    "event": 26,
+    "team_h": 14,
+    "team_a": 11,
+    "kickoff_time": "2027-02-21T14:00:00Z",
     "finished": false
   },
   {
     "event": 26,
     "team_h": 18,
     "team_a": 16,
-    "kickoff_time": "2027-02-20T15:00:00Z",
+    "kickoff_time": "2027-02-21T16:30:00Z",
     "finished": false
   },
   {
     "event": 26,
-    "team_h": 20,
-    "team_a": 9,
-    "kickoff_time": "2027-02-20T15:00:00Z",
+    "team_h": 5,
+    "team_a": 19,
+    "kickoff_time": "2027-02-22T20:00:00Z",
     "finished": false
   },
   {
     "event": 27,
-    "team_h": 2,
-    "team_a": 6,
-    "kickoff_time": "2027-02-27T15:00:00Z",
+    "team_h": 10,
+    "team_a": 13,
+    "kickoff_time": "2027-02-26T20:00:00Z",
+    "finished": false
+  },
+  {
+    "event": 27,
+    "team_h": 11,
+    "team_a": 15,
+    "kickoff_time": "2027-02-27T12:30:00Z",
     "finished": false
   },
   {
@@ -1849,29 +1856,8 @@
   },
   {
     "event": 27,
-    "team_h": 10,
-    "team_a": 13,
-    "kickoff_time": "2027-02-27T15:00:00Z",
-    "finished": false
-  },
-  {
-    "event": 27,
-    "team_h": 11,
-    "team_a": 15,
-    "kickoff_time": "2027-02-27T15:00:00Z",
-    "finished": false
-  },
-  {
-    "event": 27,
     "team_h": 12,
     "team_a": 5,
-    "kickoff_time": "2027-02-27T15:00:00Z",
-    "finished": false
-  },
-  {
-    "event": 27,
-    "team_h": 16,
-    "team_a": 1,
     "kickoff_time": "2027-02-27T15:00:00Z",
     "finished": false
   },
@@ -1886,7 +1872,21 @@
     "event": 27,
     "team_h": 19,
     "team_a": 14,
-    "kickoff_time": "2027-02-27T15:00:00Z",
+    "kickoff_time": "2027-02-27T17:30:00Z",
+    "finished": false
+  },
+  {
+    "event": 27,
+    "team_h": 2,
+    "team_a": 6,
+    "kickoff_time": "2027-02-28T14:00:00Z",
+    "finished": false
+  },
+  {
+    "event": 27,
+    "team_h": 16,
+    "team_a": 1,
+    "kickoff_time": "2027-02-28T16:30:00Z",
     "finished": false
   },
   {
