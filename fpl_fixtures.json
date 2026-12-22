@@ -1054,70 +1054,70 @@
     "team_h": 4,
     "team_a": 17,
     "kickoff_time": "2026-12-19T12:30:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "event": 16,
     "team_h": 3,
     "team_a": 7,
     "kickoff_time": "2026-12-19T15:00:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "event": 16,
     "team_h": 13,
     "team_a": 10,
     "kickoff_time": "2026-12-19T15:00:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "event": 16,
     "team_h": 15,
     "team_a": 11,
     "kickoff_time": "2026-12-19T15:00:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "event": 16,
     "team_h": 14,
     "team_a": 19,
     "kickoff_time": "2026-12-19T17:30:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "event": 16,
     "team_h": 5,
     "team_a": 12,
     "kickoff_time": "2026-12-20T14:00:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "event": 16,
     "team_h": 18,
     "team_a": 9,
     "kickoff_time": "2026-12-20T14:00:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "event": 16,
     "team_h": 20,
     "team_a": 8,
     "kickoff_time": "2026-12-20T14:00:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "event": 16,
     "team_h": 1,
     "team_a": 16,
     "kickoff_time": "2026-12-20T16:30:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "event": 16,
     "team_h": 6,
     "team_a": 2,
     "kickoff_time": "2026-12-21T20:00:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "event": 17,
